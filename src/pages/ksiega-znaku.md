@@ -11,6 +11,10 @@ ai_note: "Zasady znaku ustalił Instytut. Narzędzie AI (Claude) pomogło je spi
 
 Iławski Instytut Idei łączy dwa duchy: przyrodę (laboratorium, biologia, teren) i technikę (pracownia, elektronika, majsterkowanie). Znak mówi to samo. Żarówka to pomysł. Liść to przyroda. Gałązka obwodu drukowanego to technika. Skrót `i_` to kursor, który czeka na Twój ruch: zrób to sam.
 
+<figure class="znak-glowny">
+  <img src="/assets/marka/iii-logo-pionowe-kolor.svg" width="1973" height="2853" alt="Logo Iławskiego Instytutu Idei: niebiesko-zielona żarówka, w której prawą połówkę wpisany jest liść, a trzonek przechodzi w gałązkę obwodu drukowanego. Pod nią dwuwierszowy napis: niebieskie „Iławski”, zielone „Instytut Idei”.">
+</figure>
+
 Ta strona jest dla wszystkich, którzy robią coś z naszym znakiem: plakat na wydarzenie, slajd, koszulkę, artykuł o Instytucie albo pasek partnerów. Trzymaj się jej, a materiał będzie wyglądał jak nasz.
 
 ## Skąd się bierze i_
@@ -28,22 +32,52 @@ Nie przemalowuj `i_` na kolory żarówki i nie rysuj go innym krojem.
 
 Używaj znaków tylko z gotowych plików. Nie rysuj ich na nowo i nie składaj napisu fontem.
 
-- **Logo pionowe** — pliki `iii-logo-pionowe-*.svg`. Domyślny znak: plakaty, dokumenty, stopka strony, roll-up.
-- **Logo poziome** — pliki `iii-logo-poziome-*.svg`. Miejsca wąskie i szerokie: nagłówek dokumentu, baner, pasek partnerów.
-- **Sygnet** — pliki `iii-sygnet-*.svg`. Sama żarówka, gdy nazwa Instytutu stoi obok w tekście. Wysokość co najmniej 48 px.
-- **Skrót i_** — plik `iii-skrot-i_.svg`. Favikona, awatar w mediach społecznościowych i w fediwersum, ikona aplikacji, wszystko poniżej 48 px. Zawsze zieleń terminala na graficie, jedna wersja kolorystyczna.
+<div class="znaki">
+  <figure class="znak">
+    <div class="znak-pole"><img src="/assets/marka/iii-logo-pionowe-kolor.svg" width="1973" height="2853" loading="lazy" alt="Logo pionowe: żarówka, pod nią dwuwierszowy napis Iławski Instytut Idei."></div>
+    <figcaption><strong>Logo pionowe</strong><span class="meta">iii-logo-pionowe-*.svg</span>Domyślny znak: plakaty, dokumenty, stopka strony, roll-up.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole"><img src="/assets/marka/iii-logo-poziome-kolor.svg" width="4336" height="2174" loading="lazy" alt="Logo poziome: żarówka, obok niej dwuwierszowy napis Iławski Instytut Idei."></div>
+    <figcaption><strong>Logo poziome</strong><span class="meta">iii-logo-poziome-*.svg</span>Miejsca wąskie i szerokie: nagłówek dokumentu, baner, pasek partnerów.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole"><img src="/assets/marka/iii-sygnet-kolor.svg" width="1593" height="2174" loading="lazy" alt="Sygnet: sama żarówka z liściem i gałązką obwodu, bez napisu."></div>
+    <figcaption><strong>Sygnet</strong><span class="meta">iii-sygnet-*.svg</span>Sama żarówka, gdy nazwa Instytutu stoi obok w tekście. Wysokość co najmniej 48 px.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole"><img src="/assets/marka/iii-skrot-i_.svg" width="64" height="64" loading="lazy" alt="Skrót: zielone znaki i_ fontem mono na grafitowym kwadracie."></div>
+    <figcaption><strong>Skrót i_</strong><span class="meta">iii-skrot-i_.svg</span>Favikona, awatar w mediach społecznościowych i w fediwersum, ikona aplikacji, wszystko poniżej 48 px. Zawsze zieleń terminala na graficie, jedna wersja kolorystyczna.</figcaption>
+  </figure>
+</div>
 
 ### Wersje kolorystyczne
 
-Każdy znak ma trzy wersje:
+Każdy znak oprócz skrótu `i_` ma trzy wersje:
 
-- **-kolor** — na tle `tlo`, `powierzchnia` (jasny motyw) albo `grafit`.
-- **-czarny** — do druku w jednym kolorze i na jasnych zdjęciach. Kolor `tekst`.
-- **-bialy** — na ciemnych zdjęciach i na płaszczyznach `marka-niebieski`, `marka-zielony`, `lab`, `pracownia`.
+<div class="znaki">
+  <figure class="znak">
+    <div class="znak-pole papier"><img src="/assets/marka/iii-logo-poziome-kolor.svg" width="4336" height="2174" loading="lazy" alt="Logo poziome w kolorze na jasnym tle."></div>
+    <figcaption><strong>-kolor</strong>Na tle <code>tlo</code>, <code>powierzchnia</code> (jasny motyw) albo <code>grafit</code>.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole papier"><img src="/assets/marka/iii-logo-poziome-czarny.svg" width="4336" height="2174" loading="lazy" alt="Logo poziome w jednym ciemnym kolorze na jasnym tle."></div>
+    <figcaption><strong>-czarny</strong>Do druku w jednym kolorze i na jasnych zdjęciach. Kolor <code>tekst</code>.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole grafit"><img src="/assets/marka/iii-logo-poziome-bialy.svg" width="4336" height="2174" loading="lazy" alt="Logo poziome w bieli na grafitowym tle."></div>
+    <figcaption><strong>-bialy</strong>Na ciemnych zdjęciach i na płaszczyznach <code>marka-niebieski</code>, <code>marka-zielony</code>, <code>lab</code>, <code>pracownia</code>.</figcaption>
+  </figure>
+</div>
 
 ## Pole ochronne i minimalny rozmiar
 
 Wokół znaku zostaw wolne pole równe co najmniej szerokości kreski trzonka razy trzy, czyli mniej więcej 1/8 szerokości żarówki. Nic nie może w to pole wejść: ani tekst, ani krawędź kartki, ani inne logo.
+
+<figure class="znak pole-ochronne">
+  <div class="znak-pole"><img src="/assets/marka/iii-sygnet-kolor.svg" width="1593" height="2174" loading="lazy" alt="Sygnet otoczony przerywaną ramką odsuniętą od znaku o ósmą część jego szerokości."></div>
+  <figcaption>Przerywana ramka to granica pola ochronnego: 1/8 szerokości znaku z każdej strony. Tak samo mierzysz je dla logo pionowego i poziomego.</figcaption>
+</figure>
 
 - **Logo pionowe:** co najmniej 25 mm albo 96 px wysokości. Mniejsze napisy przestają być czytelne.
 - **Logo poziome:** co najmniej 12 mm albo 40 px wysokości.
@@ -57,15 +91,34 @@ Wokół znaku zostaw wolne pole równe co najmniej szerokości kreski trzonka ra
 - Nie kładź wersji **-kolor** na zdjęciu. Na zdjęciu użyj **-bialy** albo **-czarny**, albo podłóż pod znak płaszczyznę `powierzchnia`.
 - Nie zmieniaj napisu. Nazwa w znaku to „Iławski Instytut Idei” w dwóch wierszach: „Iławski” niebieskie, „Instytut Idei” zielone.
 
+Trzy najczęstsze błędy wyglądają tak:
+
+<div class="znaki">
+  <figure class="znak">
+    <div class="znak-pole zle obrot"><img src="/assets/marka/iii-sygnet-kolor.svg" width="1593" height="2174" loading="lazy" alt="Przykład błędu: sygnet przekrzywiony o kilkanaście stopni."></div>
+    <figcaption><span class="nie">Obrócony znak.</span>Znak stoi zawsze prosto.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole zle rozciag"><img src="/assets/marka/iii-sygnet-kolor.svg" width="1593" height="2174" loading="lazy" alt="Przykład błędu: sygnet rozciągnięty w poziomie."></div>
+    <figcaption><span class="nie">Rozciągnięty znak.</span>Skaluj proporcjonalnie, w obu wymiarach tak samo.</figcaption>
+  </figure>
+  <figure class="znak">
+    <div class="znak-pole zle cien"><img src="/assets/marka/iii-sygnet-kolor.svg" width="1593" height="2174" loading="lazy" alt="Przykład błędu: sygnet z rzuconym cieniem."></div>
+    <figcaption><span class="nie">Cień i poświata.</span>Znak jest płaski, bez efektów.</figcaption>
+  </figure>
+</div>
+
 ## Kolory
 
 Mamy dwie warstwy kolorów: kolory marki dla znaku i kolory interfejsu dla tekstu oraz elementów strony.
 
 ### Kolory marki
 
-- **marka-niebieski** `#009FE3` — technika, pomysł. Z żarówki.
-- **marka-zielony** `#41A23A` — przyroda. Z liścia.
-- **terminal** `#4ADE80` — warstwa cyfrowa: `i_`, kursor, kod, elektronika. Z ekranu.
+<ul class="kolory">
+  <li><span class="probka" style="--c:#009FE3"></span><strong>marka-niebieski</strong><span class="meta">#009FE3</span>Technika, pomysł. Z żarówki.</li>
+  <li><span class="probka" style="--c:#41A23A"></span><strong>marka-zielony</strong><span class="meta">#41A23A</span>Przyroda. Z liścia.</li>
+  <li><span class="probka" style="--c:#4ADE80"></span><strong>terminal</strong><span class="meta">#4ADE80</span>Warstwa cyfrowa: <code>i_</code>, kursor, kod, elektronika. Z ekranu.</li>
+</ul>
 
 `marka-niebieski` i `marka-zielony` pochodzą z oryginalnego logo. Używaj ich tylko w znaku, w ilustracjach i w dużych płaszczyznach, takich jak tło plakatu czy pasek. Nigdy jako koloru tekstu na jasnym tle: mają za mały kontrast.
 
@@ -73,20 +126,23 @@ Mamy dwie warstwy kolorów: kolory marki dla znaku i kolory interfejsu dla tekst
 
 ### Kolory interfejsu
 
-Wartości podajemy w kolejności: motyw jasny / motyw ciemny.
+Każda próbka jest przecięta na pół: po lewej wartość dla motywu jasnego, po prawej dla ciemnego.
 
-- **grafit** `#0B0F0C` / `#0B0F0C`
-- **tlo** `#F7F6F1` / `#121614`
-- **powierzchnia** `#FFFFFF` / `#19201C`
-- **linia** `#D9D7CC` / `#2B352F`
-- **tekst** `#1D2320` / `#E3E8E4`
-- **tekst-wyciszony** `#5B625D` / `#9BA59E`
-- **lab** `#2F7A29` / `#6FCF6A`
-- **pracownia** `#006A97` / `#4CC2F5`
-- **siatka** `#1F6B45` 7% / `#6FCF97` 6%
-- **zaznaczenie** `#CFE9D9` / `#24513A`
-- **na-akcencie** `#FFFFFF` / `#121614`
-- **obrys-fokusu** — to samo co `tekst`
+<ul class="kolory">
+  <li><span class="probka duo" style="--c:#0B0F0C;--c2:#0B0F0C"></span><strong>grafit</strong><span class="meta">#0B0F0C | #0B0F0C</span></li>
+  <li><span class="probka duo" style="--c:#F7F6F1;--c2:#121614"></span><strong>tlo</strong><span class="meta">#F7F6F1 | #121614</span></li>
+  <li><span class="probka duo" style="--c:#FFFFFF;--c2:#19201C"></span><strong>powierzchnia</strong><span class="meta">#FFFFFF | #19201C</span></li>
+  <li><span class="probka duo" style="--c:#D9D7CC;--c2:#2B352F"></span><strong>linia</strong><span class="meta">#D9D7CC | #2B352F</span></li>
+  <li><span class="probka duo" style="--c:#1D2320;--c2:#E3E8E4"></span><strong>tekst</strong><span class="meta">#1D2320 | #E3E8E4</span></li>
+  <li><span class="probka duo" style="--c:#5B625D;--c2:#9BA59E"></span><strong>tekst-wyciszony</strong><span class="meta">#5B625D | #9BA59E</span></li>
+  <li><span class="probka duo" style="--c:#2F7A29;--c2:#6FCF6A"></span><strong>lab</strong><span class="meta">#2F7A29 | #6FCF6A</span></li>
+  <li><span class="probka duo" style="--c:#006A97;--c2:#4CC2F5"></span><strong>pracownia</strong><span class="meta">#006A97 | #4CC2F5</span></li>
+  <li><span class="probka duo" style="--c:#E8ECE5;--c2:#18211C"></span><strong>siatka</strong><span class="meta">#1F6B45 7% | #6FCF97 6%</span></li>
+  <li><span class="probka duo" style="--c:#CFE9D9;--c2:#24513A"></span><strong>zaznaczenie</strong><span class="meta">#CFE9D9 | #24513A</span></li>
+  <li><span class="probka duo" style="--c:#FFFFFF;--c2:#121614"></span><strong>na-akcencie</strong><span class="meta">#FFFFFF | #121614</span></li>
+</ul>
+
+Próbka `siatka` pokazuje kolor już położony na tle: w materiałach używasz go z przezroczystością podaną pod próbką. Kolor `obrys-fokusu` to to samo co `tekst`.
 
 ### Jak ich używać
 
