@@ -269,6 +269,8 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 /* footer */
 .site-footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-block: 2rem 3rem; font-size: .9375rem; color: var(--muted); }
 .site-footer .p-name { font-weight: 650; color: var(--fg); text-decoration: none; }
+.site-footer .h-card { display: flex; align-items: flex-start; gap: 1.25rem; }
+.footer-logo { flex: none; width: 5rem; height: auto; }
 .links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 
 @media (prefers-reduced-motion: reduce) {
