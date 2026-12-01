@@ -269,6 +269,8 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 /* footer */
 .site-footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-block: 2rem 3rem; font-size: .9375rem; color: var(--muted); }
 .site-footer .p-name { font-weight: 650; color: var(--fg); text-decoration: none; }
+.site-footer .h-card { display: flex; align-items: flex-start; gap: 1.25rem; }
+.footer-logo { flex: none; width: 5rem; height: auto; }
 .links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -350,3 +352,44 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 @media (max-width: 34rem) {
   .feed-time { width: 5.75rem; font-size: .75rem; }
 }
+
+/* Księga znaku (/ksiega-znaku/): podglądy znaku, pola ochronnego i kolorów.
+   Kafelki o stałym tle (.papier, .grafit) pokazują wersję znaku w jej własnym kontekście,
+   więc nie reagują na motyw strony. */
+.znak-glowny { margin: 1.5rem 0 2rem; }
+.prose .znak-glowny img { max-width: 15rem; margin-inline: auto; background: none; }
+.znaki { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.prose .znak { margin: 0; }
+.znak-pole {
+  display: grid; place-items: center; min-height: 10rem; padding: 1.25rem;
+  background:
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 100% 16px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 16px 100%,
+    var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.znak-pole.papier { background: #f7f6f1; }
+.znak-pole.grafit { background: #0b0f0c; }
+.prose .znak-pole img { margin: 0; max-height: 7rem; width: auto; background: none; border-radius: 0; }
+.znak figcaption { margin-top: .5rem; }
+.znak strong { display: block; color: var(--fg); }
+.znak .meta { display: block; }
+
+/* Pole ochronne: przerywana ramka odsunięta o 12,5% szerokości znaku. */
+.prose .pole-ochronne img { width: 7rem; margin: 0; padding: .875rem; background: none; border-radius: 0; outline: 1px dashed var(--accent); }
+
+/* Czego nie robić: przekształcenia są celowym błędem, pokazanym na kafelku. */
+.znak-pole.zle { border-color: #c0262d; }
+.prose .zle img { opacity: .9; }
+.prose .zle.obrot img { transform: rotate(-12deg); }
+.prose .zle.rozciag img { transform: scaleX(1.6); }
+.prose .zle.cien img { filter: drop-shadow(0 6px 10px rgb(0 0 0 / .45)); }
+.znak .nie { color: #c0262d; }
+.znak .nie::before { content: "✗ "; }
+
+/* Próbki kolorów. Kolory interfejsu mają dwie wartości: jasny motyw | ciemny motyw. */
+.kolory { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; margin: 1.25rem 0 2rem; }
+.probka { display: block; height: 3.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--c); }
+.probka.duo { background: linear-gradient(90deg, var(--c) 0 50%, var(--c2) 50%); }
+.kolory strong { display: block; margin-top: .4rem; font-size: .9375rem; }
+.kolory .meta { display: block; }
