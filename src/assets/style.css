@@ -424,8 +424,8 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
    więc nie reagują na motyw strony. */
 .znak-glowny { margin: 1.5rem 0 2rem; }
 .prose .znak-glowny img { max-width: 15rem; margin-inline: auto; background: none; }
-.znak-strony { margin: 1.5rem 0 2rem; }
-.prose .znak-strony img { max-width: 12rem; margin: 0; background: none; border-radius: 0; }
+.znak-strony { margin: 1.5rem 0 2rem; text-align: center; }
+.prose .znak-strony img { max-width: 12rem; margin-inline: auto; background: none; border-radius: 0; }
 .prose img.tylko-ciemny, .tylko-ciemny { display: none; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .prose img.tylko-jasny,
