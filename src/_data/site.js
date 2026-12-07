@@ -18,8 +18,10 @@ export default {
     locality: "Iława",
     country: "Polska",
   },
-  // Znak organizacji: stopka, h-card i schema.org. Księga znaku (/ksiega-znaku/) mówi, że
-  // domyślnym znakiem jest logo pionowe; skrót `i_` zostaje favikoną i awatarem.
+  // Favikona, awatar i ikona aplikacji: znak i_ Pracowni, w wersji z krzywych.
+  icon: "/assets/marka/iii-skrot-i_.svg",
+  // Znak organizacji: stopka, h-card i schema.org. Księga znaku (/ksiega-znaku/) mówi,
+  // że domyślnym znakiem jest logo pionowe.
   logo: "/assets/marka/iii-logo-pionowe-kolor.png",
   // Link preview image for pages without their own `image` (front matter).
   ogImage: "/assets/og-default.png",

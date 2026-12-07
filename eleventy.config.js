@@ -87,7 +87,7 @@ ${content.trim()}
   // Photo: front matter `image`, else the first local image in the page content, else none (plain background).
   // The page title is written over the photo. Pages without their own title (home) get the photo only,
   // or `site.ogImage` when they have no photo either.
-  const OG_VERSION = 3; // change it when the look changes, to make all images again
+  const OG_VERSION = 5; // change it when the look changes, to make all images again
   const ogQueue = new Map();
   const firstImage = (html = "") =>
     (String(html).match(/<img\b[^>]*\bsrc="(\/assets\/[^"]+\.(?:webp|jpe?g|png))"/i) || [])[1];
