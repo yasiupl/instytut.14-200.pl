@@ -1,6 +1,73 @@
-/* Iławski Instytut Idei – one small stylesheet, no frameworks, no webfonts.
-   Two strands share one look: the biology lab (green) and the polytechnic workshop (copper).
-   Shared motif: graph paper – a lab notebook and a technical drawing at the same time. */
+/* Iławski Instytut Idei – one small stylesheet, no frameworks.
+   Two strands share one look: the biology lab (blue, as its own III LAB mark) and the
+   polytechnic workshop / default site (green, as the i_ mark).
+   Shared motif: graph paper – a lab notebook and a technical drawing at the same time.
+   Typography: self-hosted IBM Plex Sans + IBM Plex Mono (SIL OFL 1.1). */
+
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin-ext-400.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin-ext-600.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-mono-latin-ext-400.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-mono-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-mono-latin-ext-700.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-mono-latin-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
 
 :root {
   --bg: #f7f6f1;
@@ -9,30 +76,30 @@
   --muted: #5b625d;
   --line: #d9d7cc;
   --grid: rgb(31 107 69 / .07);
-  --lab: #1f6b45;        /* 6.5:1 on --bg */
-  --workshop: #a14a17;   /* 5.6:1 on --bg */
-  --accent: var(--lab);
+  --lab: #006a97;        /* 5.5:1 on --bg */
+  --workshop: #1f6b45;   /* 6.0:1 on --bg */
+  --accent: var(--workshop);
   --code-bg: #eceae1;
   --sel: #cfe9d9;
   --radius: 6px;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
-  --mono: ui-monospace, "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "JetBrains Mono", "Cascadia Code", Menlo, Consolas, "DejaVu Sans Mono", monospace;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #121614; --surface: #19201c; --fg: #e3e8e4; --muted: #9ba59e; --line: #2b352f;
-    --grid: rgb(111 207 151 / .06); --lab: #6fcf97; --workshop: #f0a46b; --code-bg: #1d2520; --sel: #24513a;
+    --grid: rgb(74 222 128 / .06); --lab: #4cc2f5; --workshop: #4ade80; --code-bg: #1d2520; --sel: #24513a;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #121614; --surface: #19201c; --fg: #e3e8e4; --muted: #9ba59e; --line: #2b352f;
-  --grid: rgb(111 207 151 / .06); --lab: #6fcf97; --workshop: #f0a46b; --code-bg: #1d2520; --sel: #24513a;
+  --grid: rgb(74 222 128 / .06); --lab: #4cc2f5; --workshop: #4ade80; --code-bg: #1d2520; --sel: #24513a;
   color-scheme: dark;
 }
 [data-area="pracownia"] { --accent: var(--workshop); --grid: color-mix(in srgb, var(--workshop) 8%, transparent); }
-[data-area="lab"] { --accent: var(--lab); }
+[data-area="lab"] { --accent: var(--lab); --grid: color-mix(in srgb, var(--lab) 8%, transparent); }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -72,11 +139,10 @@ main:focus { outline: none; }
 .mark {
   display: inline-flex; align-items: center; justify-content: center;
   width: 2.25rem; height: 2.25rem; border-radius: 5px;
-  background: #121614; color: #6fcf97;
+  background: #0b0f0c; color: #4ade80;  /* jak w pliku znaku iii-skrot-i_.svg */
   font: 700 1.2rem/1 var(--mono); letter-spacing: -.02em; padding-bottom: .1em;
 }
-[data-area="pracownia"] .mark { color: #f0a46b; }
-.brand-name { font-weight: 650; font-size: 1.05rem; letter-spacing: .005em; }
+.brand-name { font-weight: 600; font-size: 1.05rem; letter-spacing: .005em; }
 .theme-toggle {
   font: .8125rem var(--mono); color: var(--muted); background: var(--surface);
   border: 1px solid var(--line); border-radius: var(--radius);
@@ -98,7 +164,7 @@ main:focus { outline: none; }
 .nav a[data-area="pracownia"]::before { border-radius: 1px; }  /* lab = cell (circle), workshop = part (square) */
 
 /* typography */
-h1, h2, h3, h4, h5, h6 { line-height: 1.25; margin: 2.25rem 0 .75rem; font-weight: 650; letter-spacing: -.005em; }
+h1, h2, h3, h4, h5, h6 { line-height: 1.25; margin: 2.25rem 0 .75rem; font-weight: 600; letter-spacing: -.005em; }
 h1 { font-size: clamp(1.6rem, 4vw, 2.1rem); margin-top: 0; }
 h2 { font-size: 1.35rem; }
 h3 { font-size: 1.125rem; }
@@ -107,7 +173,7 @@ h4, h5, h6 { font-size: 1rem; }
 p, ul, ol { margin: 0 0 1rem; }
 ul { padding-left: 1.4rem; }
 li::marker { color: var(--accent); }
-strong { font-weight: 650; }
+strong { font-weight: 600; }
 code, pre { font-family: var(--mono); font-size: .9em; background: var(--code-bg); border-radius: 4px; }
 code { padding: .1em .35em; }
 pre { padding: 1rem; overflow-x: auto; }
@@ -194,7 +260,7 @@ figcaption { font-size: .875rem; color: var(--muted); margin-top: .35rem; }
   border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: var(--radius);
 }
 .area-card:hover { border-color: var(--accent); }
-.area-name { font-size: 1.3rem; font-weight: 650; color: var(--accent); }
+.area-name { font-size: 1.3rem; font-weight: 600; color: var(--accent); }
 .area-text { color: var(--muted); font-size: .975rem; }
 .area-card .more { position: absolute; right: 1.25rem; bottom: .9rem; color: var(--accent); font-size: 1.2rem; }
 
@@ -268,7 +334,9 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 
 /* footer */
 .site-footer { border-top: 1px solid var(--line); margin-top: 4rem; padding-block: 2rem 3rem; font-size: .9375rem; color: var(--muted); }
-.site-footer .p-name { font-weight: 650; color: var(--fg); text-decoration: none; }
+.site-footer .p-name { font-weight: 600; color: var(--fg); text-decoration: none; }
+.site-footer .h-card { display: flex; align-items: flex-start; gap: 1.25rem; margin-bottom: 1rem; }
+.footer-logo { flex: none; width: 6.25rem; height: auto; padding: .625rem; }  /* 80 px znaku + pole ochronne 1/8 szerokości */
 .links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -350,3 +418,88 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 @media (max-width: 34rem) {
   .feed-time { width: 5.75rem; font-size: .75rem; }
 }
+
+/* Księga znaku (/ksiega-znaku/): podglądy znaku, pola ochronnego i kolorów.
+   Kafelki o stałym tle (.papier, .grafit) pokazują wersję znaku w jej własnym kontekście,
+   więc nie reagują na motyw strony. */
+.znak-glowny { margin: 1.5rem 0 2rem; }
+.prose .znak-glowny img { max-width: 15rem; margin-inline: auto; background: none; }
+.znak-strony { margin: 1.5rem 0 2rem; text-align: center; }
+.prose .znak-strony img { max-width: 12rem; margin-inline: auto; background: none; border-radius: 0; }
+.prose img.tylko-ciemny, .tylko-ciemny { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .prose img.tylko-jasny,
+  :root:not([data-theme="light"]) .tylko-jasny { display: none; }
+  :root:not([data-theme="light"]) .prose img.tylko-ciemny,
+  :root:not([data-theme="light"]) .tylko-ciemny { display: block; }
+}
+:root[data-theme="dark"] .prose img.tylko-jasny,
+:root[data-theme="dark"] .tylko-jasny { display: none; }
+:root[data-theme="dark"] .prose img.tylko-ciemny,
+:root[data-theme="dark"] .tylko-ciemny { display: block; }
+.znaki { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 1.5rem 0 2rem; }
+.prose .znak { margin: 0; }
+.znak-pole {
+  display: grid; place-items: center; min-height: 10rem; padding: 1.25rem;
+  background:
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 100% 16px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 16px 100%,
+    var(--surface);
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.znak-pole.papier { background: #f7f6f1; }
+.znak-pole.bialy { background: #fff; }
+.znak-pole.grafit { background: #0b0f0c; }
+.prose .znak-pole img { margin: 0; max-height: 7rem; width: auto; background: none; border-radius: 0; }
+.znak figcaption { margin-top: .5rem; }
+.znak figcaption > strong:first-child { display: block; color: var(--fg); }
+.znak .meta { display: block; }
+
+/* Pole ochronne: przerywana ramka odsunięta o 12,5% szerokości znaku. */
+.prose .pole-ochronne { margin: 1.5rem 0 2rem; }
+.prose .pole-ochronne img { width: 7rem; margin: 0; padding: .875rem; background: none; border-radius: 0; outline: 1px dashed var(--accent); }
+
+/* Czego nie robić: przekształcenia są celowym błędem, pokazanym na kafelku. */
+.znaki { --nie: #c0262d; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .znaki { --nie: #f58b8b; } }
+:root[data-theme="dark"] .znaki { --nie: #f58b8b; }
+.znak-pole.zle { border-color: var(--nie); }
+.prose .zle img { opacity: .9; }
+.prose .zle.obrot img { transform: rotate(-12deg); }
+.prose .zle.rozciag img { transform: scaleX(1.6); }
+.prose .zle.cien img { filter: drop-shadow(0 6px 10px rgb(0 0 0 / .45)); }
+.znak .nie { display: block; color: var(--nie); }
+.znak .nie::before { content: "✗ "; }
+
+/* Próbki kolorów. Kolory interfejsu mają dwie wartości: jasny motyw | ciemny motyw. */
+.kolory { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .75rem; margin: 1.25rem 0 2rem; }
+.probka { display: block; height: 3.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--c); }
+.probka.duo { background: linear-gradient(90deg, var(--c) 0 50%, var(--c2) 50%); }
+.kolory strong { display: block; margin-top: .4rem; font-size: .9375rem; }
+.kolory .meta { display: block; }
+
+/* Typografia w księdze znaku: próbki krojów. */
+.fonty { list-style: none; padding: 0; display: grid; gap: 1rem; margin: 1.25rem 0 2rem; }
+.fonty li {
+  padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--surface); font-size: .9375rem;
+}
+.fonty strong { display: block; margin-top: .75rem; }
+.fonty .meta { display: block; margin-bottom: .35rem; }
+.proba { font-size: 1.75rem; line-height: 1.25; margin: 0; }
+.proba-mini { margin: .25rem 0 0; color: var(--muted); font-size: .9375rem; word-spacing: .1em; }
+.proba.sans, .proba-mini.sans { font-family: var(--sans); font-weight: 600; }
+.proba-mini.sans { font-weight: 400; }
+.proba.mono, .proba-mini.mono { font-family: var(--mono); }
+.fonty .pliki { display: block; margin-top: .5rem; font-family: var(--mono); font-size: .8125rem; }
+.znak .pliki { display: block; margin-top: .4rem; font-family: var(--mono); font-size: .8125rem; }
+
+/* Wzory materiałów w księdze znaku (social media i papeteria A4). */
+.wzory { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+.prose .wzor { margin: 0; }
+.prose .wzor img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.prose .wzor-a4 { max-width: 28rem; margin: 1.5rem 0 2rem; }
+.prose .wzor-a4 img { background: #fff; }
+.wzor figcaption { margin-top: .6rem; }
+.wzor figcaption > strong:first-child { display: block; color: var(--fg); }
+.wzor .meta { display: block; }

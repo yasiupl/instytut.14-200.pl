@@ -7,6 +7,10 @@ area: "pracownia"
 permalink: "/pracownia/"
 ---
 
+<figure class="znak-strony">
+  <img src="/assets/marka/iii-skrot-i_.svg" width="160" height="160" alt="Znak i_ – Pracownia politechniczna Iławskiego Instytutu Idei">
+</figure>
+
 <p class="status"><strong>Nowy pomysł.</strong> Pracownia jeszcze nie działa. Szukamy ludzi, miejsca i narzędzi. Jeśli chcesz współtworzyć ją od początku, <a href="#jak-dolaczyc">dołącz</a>.</p>
 
 Laboratorium jest pracownią biologiczną: pipety, bakterie, DNA. **Pracownia politechniczna** to jej siostra od wszystkiego, co da się zlutować, wydrukować, zaprogramować, rozkręcić i złożyć z powrotem.

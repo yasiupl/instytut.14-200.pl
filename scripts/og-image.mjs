@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const FONTS = path.join(path.dirname(fileURLToPath(import.meta.url)), "fonts");
-const BOLD = { file: path.join(FONTS, "Inter-Bold.otf"), name: "Inter Bold" };
-const MEDIUM = { file: path.join(FONTS, "Inter-Medium.otf"), name: "Inter Medium" };
+const BOLD = { file: path.join(FONTS, "IBMPlexSans-SemiBold.ttf"), name: "IBM Plex Sans SemiBold" };
+const MEDIUM = { file: path.join(FONTS, "IBMPlexMono-Regular.ttf"), name: "IBM Plex Mono" };
 
 export const OG = { width: 1200, height: 630 };
 const PAD = 72;

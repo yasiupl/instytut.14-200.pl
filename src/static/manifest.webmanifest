@@ -5,5 +5,5 @@
   "display": "browser",
   "background_color": "#0b0f0c",
   "theme_color": "#0b0f0c",
-  "icons": [{ "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+  "icons": [{ "src": "/assets/marka/iii-skrot-i_.svg", "sizes": "any", "type": "image/svg+xml" }]
 }

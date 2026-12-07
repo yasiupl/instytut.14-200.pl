@@ -4,10 +4,12 @@ description: "Zaczęło się w 2019 roku.... Najpierw zorganizowaliśmy pierwsz�
 date: "2025-01-01"
 lang: "pl"
 permalink: "/o-nas/"
-image: "/assets/img/7040305d8cf4.webp"
+image: "/assets/marka/iii-logo-pionowe-kolor.png"
 ---
 
-![](/assets/img/7040305d8cf4.webp)
+<figure class="znak-strony">
+  <img src="/assets/marka/iii-logo-pionowe-kolor.svg" width="1973" height="2853" alt="Logo Iławskiego Instytutu Idei">
+</figure>
 
 Zaczęło się w 2019 roku....
 

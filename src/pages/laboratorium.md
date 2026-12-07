@@ -7,12 +7,15 @@ date: "2025-01-01"
 lang: "pl"
 permalink: "/laboratorium/"
 redirect_from: ["/synbio_lab"]
-image: "/assets/img/77c6bcfdea1c.webp"
+image: "/assets/marka/iii-lab-kolor-ciemny.png"
 ---
 
 ## Laboratorium Biologii Syntetycznej w Iławie
 
-![](/assets/img/77c6bcfdea1c.webp)
+<figure class="znak-strony">
+  <img class="tylko-jasny" src="/assets/marka/iii-lab-kolor.svg" width="878" height="1052" alt="Logo III LAB – Laboratorium Biologii Syntetycznej Iławskiego Instytutu Idei">
+  <img class="tylko-ciemny" src="/assets/marka/iii-lab-kolor-ciemny.svg" width="878" height="1052" alt="Logo III LAB – Laboratorium Biologii Syntetycznej Iławskiego Instytutu Idei">
+</figure>
 
 Nasza przestrzeń aktywności - III LAB, znajduje się na [ul. Królowej Jadwigi 18B w Iławie](/kontakt/#dojscie). Mamy tu 3 stanowiska w naszym edukacyjnym laboratorium biologii i przestrzeń na spotkania i/lub wirtualną rzeczywistość. Wejście z boku budynku. Bezpośrednio nad Domem Weterana i Małpim Gajem. Więcej w zakładce [KONTAKT – mapa dojścia](/kontakt/#dojscie)
 
