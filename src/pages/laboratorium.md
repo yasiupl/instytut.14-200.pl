@@ -1,23 +1,21 @@
 ---
 summary: "Edukacyjne Laboratorium Biologii Syntetycznej – III LAB na ul. Królowej Jadwigi."
 area: "lab"
-title: "Laboratorium"
-description: "Laboratorium Biologii Syntetycznej w Iławie Nasza przestrzeń aktywności - III LAB, znajduje się na [ul. Królowej Jadwigi 18B w Iławie](/kontakt/#dojscie). Mamy tu 3 stanowiska w naszym edukacyjnym labo"
+title: "Laboratorium Biologii Syntetycznej"
+description: "Edukacyjne laboratorium biologii syntetycznej i genomiki III LAB przy ul. Królowej Jadwigi 18B w Iławie – kursy, badania terenowe i dostęp w trybie Fab Lab."
 date: "2025-01-01"
 lang: "pl"
 permalink: "/laboratorium/"
 redirect_from: ["/synbio_lab"]
-image: "/assets/marka/iii-lab-kolor-ciemny.png"
+image: "/assets/img/9ef28cd9f975.webp"
 ---
-
-## Laboratorium Biologii Syntetycznej w Iławie
 
 <figure class="znak-strony">
   <img class="tylko-jasny" src="/assets/marka/iii-lab-kolor.svg" width="878" height="1052" alt="Logo III LAB – Laboratorium Biologii Syntetycznej Iławskiego Instytutu Idei">
   <img class="tylko-ciemny" src="/assets/marka/iii-lab-kolor-ciemny.svg" width="878" height="1052" alt="Logo III LAB – Laboratorium Biologii Syntetycznej Iławskiego Instytutu Idei">
 </figure>
 
-Nasza przestrzeń aktywności - III LAB, znajduje się na [ul. Królowej Jadwigi 18B w Iławie](/kontakt/#dojscie). Mamy tu 3 stanowiska w naszym edukacyjnym laboratorium biologii i przestrzeń na spotkania i/lub wirtualną rzeczywistość. Wejście z boku budynku. Bezpośrednio nad Domem Weterana i Małpim Gajem. Więcej w zakładce [KONTAKT – mapa dojścia](/kontakt/#dojscie)
+Edukacyjne laboratorium biologii syntetycznej i genomiki **III LAB** działa w siedzibie Instytutu przy [ul. Królowej Jadwigi 18B w Iławie](/kontakt/#dojscie). Mamy tu 3 stanowiska do praktycznej pracy laboratoryjnej i przestrzeń na spotkania oraz wirtualną rzeczywistość. Wejście z boku budynku, bezpośrednio nad Domem Weterana i Małpim Gajem — więcej w zakładce [KONTAKT – mapa dojścia](/kontakt/#dojscie).
 
 Kursy - sprawdź czy obecnie prowadzimy nabór: [PRAKTYCZNY KURS BIOLOGII SYNTETYCZNEJ I GENOMIKI](/kurs/)
 

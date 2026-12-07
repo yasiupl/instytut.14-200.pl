@@ -1,17 +1,18 @@
 ---
 title: "Pracownia politechniczna"
-description: "Nowy pomysł Iławskiego Instytutu Idei: wspólny warsztat w Iławie, w którym można budować, naprawiać, programować i mierzyć. Otwarty, prowadzony przez społeczność."
+description: "Wspólny warsztat Iławskiego Instytutu Idei przy ul. Królowej Jadwigi 18B: elektronika, druk 3D, naprawy, programowanie, AI i pomiary środowiska. Otwarty dla mieszkańców."
 date: "2026-10-14"
 lang: "pl"
 area: "pracownia"
 permalink: "/pracownia/"
+image: "/assets/img/spotkanie-25-11-dron.webp"
 ---
 
 <figure class="znak-strony">
   <img src="/assets/marka/iii-skrot-i_.svg" width="160" height="160" alt="Znak i_ – Pracownia politechniczna Iławskiego Instytutu Idei">
 </figure>
 
-<p class="status"><strong>Nowy pomysł.</strong> Pracownia jeszcze nie działa. Szukamy ludzi, miejsca i narzędzi. Jeśli chcesz współtworzyć ją od początku, <a href="#jak-dolaczyc">dołącz</a>.</p>
+<p class="status"><strong>Pracownia ruszyła.</strong> Za nami <a href="/aktualnosci/po-pierwszym-spotkaniu-otwartych-pracowni/">pierwsze spotkanie organizacyjne (25 listopada, 18 osób)</a> i <a href="/aktualnosci/po-spotkaniu-2-grudnia/">spotkanie grudniowe</a>. Spotykamy się w środy o 18:00 przy ul. Królowej Jadwigi 18B — zapraszamy do dalszej współpracy, <a href="#jak-dolaczyc">dołącz do nas</a>.</p>
 
 Laboratorium jest pracownią biologiczną: pipety, bakterie, DNA. **Pracownia politechniczna** to jej siostra od wszystkiego, co da się zlutować, wydrukować, zaprogramować, rozkręcić i złożyć z powrotem.
 
@@ -79,4 +80,4 @@ Nie jesteśmy pierwsi. W latach 80. przy Miejskim Domu Kultury działała pracow
 1. **Napisz do nas** na [kontakt@instytut.ilawa.pl](mailto:kontakt@instytut.ilawa.pl). Powiedz, co chcesz robić albo czego chcesz się nauczyć.
 2. **Podziel się narzędziami.** Masz w szafie lutownicę, drukarkę 3D albo oscyloskop, który się kurzy? Może przydać się innym.
 3. **Zaproponuj projekt albo warsztat.** Pierwsze spotkania zorganizujemy wokół tego, co zgłosicie.
-4. **Obserwuj [aktualności](/aktualnosci/).** Tam ogłosimy pierwsze spotkanie.
+4. **Obserwuj [aktualności](/aktualnosci/) i wpadnij na [Discorda](/discord).** Tam wrzucamy podsumowania spotkań i najbliższe terminy.
