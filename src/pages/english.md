@@ -1,15 +1,11 @@
 ---
-title: "Iława Institute of Ideas"
-description: "About us Ilavian Institute of Ideas We would like to make it easier for members of smaller communities to access world-class education and technology. We raise public awareness of "
+title: "Ilavian Institute of Ideas"
+description: "Ilavian Institute of Ideas (Iława, Poland): educational synthetic biology & genomics lab, polytechnic makerspace, science outreach, and hands-on technology education."
 date: "2025-01-01"
 lang: "en"
 permalink: "/english/"
 image: "/assets/img/9ef28cd9f975.webp"
 ---
-
-## About us
-
-### Ilavian Institute of Ideas
 
 **We would like to make it easier for members of smaller communities to access world-class education and technology. We raise public awareness of the need to protect nature.**
 

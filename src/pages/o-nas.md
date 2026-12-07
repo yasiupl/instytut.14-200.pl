@@ -1,19 +1,19 @@
 ---
 title: "O nas"
-description: "Zaczęło się w 2019 roku.... Najpierw zorganizowaliśmy pierwszą w Iławie Noc Biologów - pomysł z Wydziału Biologii i Biotechnologii UWM w Olsztynie. Na tej imprezie w latach poprzed"
+description: "Stowarzyszenie edukacyjne z Iławy działające od 2019 roku: Noc Biologów, Klub Nauki, laboratorium biologii syntetycznej III LAB i otwarta pracownia politechniczna."
 date: "2025-01-01"
 lang: "pl"
 permalink: "/o-nas/"
-image: "/assets/marka/iii-logo-pionowe-kolor.png"
+image: "/assets/img/9621d7658a17.webp"
 ---
 
 <figure class="znak-strony">
   <img src="/assets/marka/iii-logo-pionowe-kolor.svg" width="1973" height="2853" alt="Logo Iławskiego Instytutu Idei">
 </figure>
 
-Zaczęło się w 2019 roku....
+**Iławski Instytut Idei** to społeczne stowarzyszenie z Iławy, które od 2019 roku łączy edukację przyrodniczą, biologię syntetyczną i nowoczesne technologie — od plenerowych pikników naukowych po własne [laboratorium](/laboratorium/) i [pracownię politechniczną](/pracownia/).
 
-Najpierw zorganizowaliśmy pierwszą w Iławie Noc Biologów - pomysł z Wydziału Biologii i Biotechnologii UWM w Olsztynie.
+Zaczęło się w 2019 roku. Najpierw zorganizowaliśmy pierwszą w Iławie Noc Biologów - pomysł z Wydziału Biologii i Biotechnologii UWM w Olsztynie.
 
 Na tej imprezie w latach poprzednich bywaliśmy cyklicznie z naszymi dziećmi w stolicy Warmii i Mazur. Ale przyszła pandemia, impreza stacjonarnie nie mogła się odbyć, a my bardzo chcieliśmy, by dzieci w Iławie posmakowały nieco tej wyjątkowej, naukowej atmosfery. W iławskim wydarzeniu w Lasku Miejskim przy stacji Iława Miasto, ku naszemu zaskoczeniu, ale i radości, wzięło udział ok. 50 drużyn.
 
