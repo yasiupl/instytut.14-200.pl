@@ -7,14 +7,28 @@
   </ul><h2 class="year">{{ y }}</h2><ul class="entry-list">
   {%- set lastYear = y %}
   {%- endif %}
-  <li class="h-entry"{% if e.data.area %} data-area="{{ e.data.area }}"{% endif %}>
+  <li class="h-entry{% if e.event %} h-event{% endif %}"{% if e.data.area %} data-area="{{ e.data.area }}"{% endif %}>
+    {%- if e.url %}
     <a class="u-url entry-link" href="{{ e.url }}">
+    {%- else %}
+    <span class="entry-link">
+    {%- endif %}
       {%- if e.data.image and not compact %}
       <img class="u-photo thumb" src="{{ e.data.image }}" alt="" loading="lazy" decoding="async" width="96" height="72">
+      {%- elseif e.event and not compact %}
+      <span class="thumb event-thumb{% if e.upcoming %} upcoming{% endif %}" aria-hidden="true">
+        <span class="event-month">{{ e.month }}</span>
+        <span class="event-day">{{ e.day }}</span>
+      </span>
       {%- endif %}
       <span class="entry-body">
         <span class="entry-meta">
+          {%- if e.event %}
+          <time class="dt-start" datetime="{{ e.date | isoDate }}">{{ e.localDate }}</time>
+          <span class="event-tag{% if e.upcoming %} upcoming{% endif %}"><svg class="event-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.2" width="12" height="10.8" rx="1.5"/><path d="M5 1.8v2.8M11 1.8v2.8M2 6.8h12"/></svg>{{ "zapowiedź" if e.upcoming else "wydarzenie" }}</span>
+          {%- else %}
           <time class="dt-published" datetime="{{ e.date | isoDate }}">{{ e.date | isoDate | truncate(10, true, "") }}</time>
+          {%- endif %}
           {%- if e.data.area %} <span class="tag">{{ site.areas[e.data.area].name }}</span>{% endif %}
           {%- if e.data.ai %} <span class="ai-tag" title="{{ site.ai.levels[e.data.ai].label }}">AI</span>{% endif %}
         </span>
@@ -23,7 +37,11 @@
         <span class="p-summary entry-summary">{{ e.data.summary }}</span>
         {%- endif %}
       </span>
+    {%- if e.url %}
     </a>
+    {%- else %}
+    </span>
+    {%- endif %}
   </li>
 {%- endfor %}
 </ul>

@@ -8,6 +8,13 @@ image: /assets/img/spotkanie-2-12-balon-stratosfera.webp
 image_alt: Zdjęcie z misji stratosferycznej z Iławy – u góry widać Zatokę Gdańską i Bałtyk, a na dole północny fragment Jezioraka
 image_caption: Zdjęcie z misji stratosferycznej z Iławy. U góry widać Zatokę Gdańską i Bałtyk, a na dole północny fragment Jezioraka.
 hero: true
+events:
+  - title: "Otwarty warsztat"
+    start: "2026-12-02 18:00"
+    rrule: "FREQ=WEEKLY;BYDAY=WE"
+    exdate: ["2026-12-16 18:00", "2026-12-23 18:00", "2026-12-30 18:00"]
+  - title: "Spotkanie świąteczne"
+    start: "2026-12-16 18:00"
 ---
 Dziękujemy wszystkim, którzy przyszli w środę 2 grudnia do warsztatu przy [ul. Królowej Jadwigi 18B](/kontakt/#dojscie), a tym, którzy tym razem nie dali rady, dziękujemy, że daliście znać.
 

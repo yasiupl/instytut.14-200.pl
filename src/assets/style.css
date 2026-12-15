@@ -290,6 +290,7 @@ figcaption { font-size: .875rem; color: var(--muted); margin-top: .35rem; }
 .all a:hover { text-decoration: underline; }
 @media (max-width: 34rem) {
   .thumb { width: 4.5rem; height: 3.5rem; }
+  .event-day { font-size: 1.25rem; }
   .entry-list.compact .entry-meta { margin-left: 0; order: 0; }
 }
 .pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1rem; }
@@ -503,3 +504,46 @@ label { display: block; margin-bottom: .25rem; font-size: .9375rem; }
 .wzor figcaption { margin-top: .6rem; }
 .wzor figcaption > strong:first-child { display: block; color: var(--fg); }
 .wzor .meta { display: block; }
+
+/* Terminy z aktualności (aktualność z front matter `events`). */
+.event-list { margin: 0 0 1.5rem; padding: .9rem 1.1rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); }
+.event-list ul { margin: 0 0 .5rem; padding-left: 1.1rem; }
+.event-list p { margin: 0; }
+
+/* Ikona kalendarza i etykieta wydarzenia na osi czasu /aktualnosci. */
+.event-thumb {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--surface); border-color: var(--line);
+  font-family: var(--mono); text-align: center;
+}
+.event-thumb.upcoming { border-color: var(--accent); }
+.event-month {
+  display: block; padding: .18rem 0 .14rem;
+  background: var(--muted); color: var(--bg);
+  font-size: .6875rem; font-weight: 700; line-height: 1.1; letter-spacing: .08em; text-transform: uppercase;
+}
+.event-thumb.upcoming .event-month { background: var(--accent); }
+.event-day {
+  flex: 1; display: grid; place-items: center;
+  font-size: 1.65rem; font-weight: 700; line-height: 1; color: var(--fg);
+  background:
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 100% 10px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 10px 100%,
+    var(--surface);
+}
+.entry-link:hover .event-thumb { border-color: var(--accent); }
+.event-tag {
+  display: inline-flex; align-items: center; gap: .32rem;
+  white-space: nowrap; color: var(--muted);
+}
+.event-tag.upcoming { color: var(--accent); font-weight: 600; }
+.event-icon { flex: none; display: block; }
+
+/* Stan warsztatu na stronie głównej (src/assets/whois.js). */
+.whois { margin: 0 0 2rem; }
+.whois .section-title { margin-top: 0; }
+.whois-state { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .6rem; margin: 0; font-size: 1.15rem; }
+.whois-dot { flex: none; align-self: center; width: .8rem; height: .8rem; border-radius: 50%; border: 2px solid var(--muted); }
+.whois-state[data-state="open"] .whois-dot { background: var(--workshop); border-color: var(--workshop); }
+.whois-state[data-state="open"] strong { color: var(--workshop); }
+.whois-sub { color: var(--muted); font-size: 1rem; }

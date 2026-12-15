@@ -29,6 +29,21 @@
       "permanent": true
     },
     {
+      "source": "/majsterkowanie",
+      "destination": "/aktualnosci/majsterkowanie-w-ilawie/",
+      "permanent": true
+    },
+    {
+      "source": "/poprzyj-otwarte-pracownie-eksperymentu",
+      "destination": "/aktualnosci/otwarte-pracownie-eksperymentu/",
+      "permanent": true
+    },
+    {
+      "source": "/poprzyj-otwarte-pracownie-eksperymentu/otwarte-pracownie-eksperymentu",
+      "destination": "/aktualnosci/otwarte-pracownie-eksperymentu/",
+      "permanent": true
+    },
+    {
       "source": "/dolacz",
       "destination": "/czlonkostwo/",
       "permanent": true
@@ -184,21 +199,6 @@
       "permanent": true
     },
     {
-      "source": "/majsterkowanie",
-      "destination": "/aktualnosci/majsterkowanie-w-ilawie/",
-      "permanent": true
-    },
-    {
-      "source": "/poprzyj-otwarte-pracownie-eksperymentu",
-      "destination": "/aktualnosci/otwarte-pracownie-eksperymentu/",
-      "permanent": true
-    },
-    {
-      "source": "/poprzyj-otwarte-pracownie-eksperymentu/otwarte-pracownie-eksperymentu",
-      "destination": "/aktualnosci/otwarte-pracownie-eksperymentu/",
-      "permanent": true
-    },
-    {
       "source": "/home",
       "destination": "/",
       "permanent": true
@@ -235,6 +235,19 @@
     {
       "source": "/(feed.xml|feed.json)",
       "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/kalendarz.ics",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/calendar; charset=utf-8"
+        },
         {
           "key": "Access-Control-Allow-Origin",
           "value": "*"

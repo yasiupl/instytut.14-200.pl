@@ -23,6 +23,18 @@ layout: base.njk
     </figure>
     {%- endif %}
   </header>
+  {%- if events %}
+  {#- Terminy z aktualności: widoczny wpis (poza e-content) i dane schema.org dla wyszukiwarek. Kalendarz: /kalendarz.ics #}
+  <aside class="event-list" aria-label="Terminy">
+    <ul>
+      {%- for e in events %}
+      <li class="h-event"><span class="p-name">{{ e.title }}</span>: {{ e | eventLabel }}</li>
+      {%- endfor %}
+    </ul>
+    <p class="small"><a href="/kalendarz.ics">Dodaj do kalendarza (.ics)</a> · <a href="/#whois">Czy warsztat jest otwarty?</a></p>
+  </aside>
+  <script type="application/ld+json">{{ events | eventsLd | safe }}</script>
+  {%- endif %}
   {{- ai | aiNotice(ai_note) | safe }}
   <div class="e-content prose">
     {{ content | safe }}
