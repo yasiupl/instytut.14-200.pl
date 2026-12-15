@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { access, mkdir, stat } from "node:fs/promises";
 import path from "node:path";
 import { OG, makeOgImage } from "./scripts/og-image.mjs";
+import { eventsJsonLd, eventLabel, timelineOf } from "./scripts/events.mjs";
 import webmentionsHtml from "./scripts/webmention-html.mjs";
 import site from "./src/_data/site.js";
 
@@ -15,6 +16,8 @@ const ENTRANCE = { lat: 53.592988, lon: 19.565722 };
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/static": "/" });
+  // The same .ics reader the API uses, for the open/closed widget on the home page (assets/whois.js).
+  eleventyConfig.addPassthroughCopy({ "api/_lib/ics.js": "assets/js/ics.js" });
   // src/static is copied as is (e.g. the CMS in /admin/), never rendered as a template.
   eleventyConfig.ignores.add("src/static/**");
 
@@ -72,6 +75,16 @@ ${content.trim()}
 </div>`);
 
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
+  // Events of a news post (front matter `events`, see scripts/events.mjs): schema.org JSON-LD and a visible label.
+  eleventyConfig.addFilter("eventsLd", (list = []) => eventsJsonLd(list, site.title, site.url));
+  eleventyConfig.addFilter("eventLabel", (e) => eventLabel(e));
+  // /aktualnosci: posty i wydarzenia w jednej chronologii (scripts/events.mjs, timelineOf).
+  eleventyConfig.addFilter("timeline", (posts = [], events = []) => timelineOf(posts, events, Date.now()));
+  // JSON-LD dla wydarzeń z listy (pusty napis, gdy nie ma żadnego).
+  eleventyConfig.addFilter("eventsLdOf", (list = []) => {
+    const ev = list.filter((e) => e.event);
+    return ev.length ? eventsJsonLd(ev, site.title, site.url) : "";
+  });
   eleventyConfig.addFilter("plDate", (d) =>
     new Date(d).toLocaleDateString("pl-PL", { year: "numeric", month: "long", day: "numeric" })
   );

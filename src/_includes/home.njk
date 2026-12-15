@@ -7,6 +7,17 @@ layout: base.njk
   <p class="small">{{ site.address.street }}, {{ site.address.locality }} · <a href="/kontakt/#dojscie">jak do nas trafić (mapa)</a></p>
 </section>
 
+<section class="whois" id="whois" aria-labelledby="whois-title" data-whois data-ics="/kalendarz.ics">
+  <h2 id="whois-title" class="section-title">Czy warsztat jest otwarty?</h2>
+  <p class="whois-state" data-state="unknown">
+    <span class="whois-dot" aria-hidden="true"></span>
+    <strong data-whois-label>sprawdzam…</strong>
+    <span class="whois-sub" data-whois-sub></span>
+  </p>
+  <noscript><p class="small">Stan pokazuje się po włączeniu JavaScriptu. Terminy są w <a href="/kalendarz.ics">kalendarzu .ics</a> i w <a href="/aktualnosci/">aktualnościach</a>.</p></noscript>
+</section>
+<script type="module" src="/assets/whois.js"></script>
+
 <section class="areas" aria-label="Czym się zajmujemy">
   {%- for key, a in site.areas %}
   <a class="area-card" data-area="{{ key }}" href="{{ a.url }}">

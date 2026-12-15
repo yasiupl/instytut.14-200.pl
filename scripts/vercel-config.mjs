@@ -51,6 +51,13 @@ const config = {
       source: "/(feed.xml|feed.json)",
       headers: [{ key: "Access-Control-Allow-Origin", value: "*" }],
     },
+    {
+      source: "/kalendarz.ics",
+      headers: [
+        { key: "Content-Type", value: "text/calendar; charset=utf-8" },
+        { key: "Access-Control-Allow-Origin", value: "*" },
+      ],
+    },
   ],
 };
 
